@@ -16,12 +16,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Serif:wght@400;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Serif:wght@400;700&display=swap"
       rel="stylesheet"
+    />
     />
 
     <link rel="stylesheet" href="./pages/index.css" />
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
     <title>Coffee Shop</title>
   </head>
 
@@ -88,7 +89,6 @@
                 height="315"
                 src="https://www.youtube.com/embed/j6VlT_jUVPc?si=bsstUDW3wW3cv450"
                 title="YouTube video player"
-                frameborder="0"
                 allow="
                   accelerometer;
                   autoplay;
@@ -112,7 +112,6 @@
                 height="315"
                 src="https://www.youtube.com/embed/st571DYYTR8?si=pMGXJsysDprFWafk"
                 title="YouTube video player"
-                frameborder="0"
                 allow="
                   accelerometer;
                   autoplay;
@@ -173,6 +172,7 @@
                   type="email"
                   class="form__input"
                   placeholder="email@email.com"
+                  required
                 />
               </label>
             </fieldset>
@@ -181,7 +181,12 @@
               for="book-a-table"
               class="form__label form__label_type_checkbox"
             >
-              <input id="book-a-table" type="checkbox" class="form__checkbox" />
+              <input
+                id="book-a-table"
+                type="checkbox"
+                class="form__checkbox"
+                required
+              />
               I agree with the terms of use
             </label>
           </form>
@@ -284,7 +289,7 @@
             class="footer__logo"
           />
           <div class="footer__column">
-            <h3 class="footer__colum-heading">Social Media</h3>
+            <h3 class="footer__column-heading">Social Media</h3>
             <ul class="footer__list">
               <li class="footer__list-item">
                 <a href="#" class="footer__social-link"

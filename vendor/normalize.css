@@ -349,8 +349,3 @@ template {
 [hidden] {
   display: none;
 }
-.page {
-  font-family: "Inter", Arial, sans-serif;
-  font-size: 16px;
-  line-height: 20px;
-}
