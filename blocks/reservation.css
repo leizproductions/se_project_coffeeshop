@@ -1,6 +1,5 @@
 .reservation {
   padding: 100px 80px 120px;
-  text-align: center;
   background-color: #d9e7ff;
   background-image: url(../images/background_reservation.svg);
   background-size: cover;
@@ -8,7 +7,7 @@
   background-repeat: no-repeat;
 }
 .reservation__title {
-  margin-bottom: 0 0 80px;
+  margin-bottom: 80px;
   text-align: center;
   font-family: "Inter", Arial, sans-serif;
   font-weight: 500;
